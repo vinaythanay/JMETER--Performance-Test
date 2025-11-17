@@ -132,7 +132,7 @@ jmeter -n -t test-plans/api-load-test.jmx -l results/load-test-results.jtl -e -o
 
 ## 📊 Test Results
 
-<img width="1439" height="896" alt="jmeter-performance-report" src="https://github.com/user-attachments/assets/1701c32c-d237-47de-b447-5063a3bd73ff" />
+<img width="1439" height="896" alt="jmeter-performance-report" src="https://github.com/vinaythanay/JMETER--Performance-Test/blob/main/JMETER-performance-test/performance-test.png" />
 
 ### Metrics Monitored
 
