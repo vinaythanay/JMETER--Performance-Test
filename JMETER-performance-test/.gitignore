@@ -1,0 +1,81 @@
+# .gitignore for JMeter Performance Testing Project
+
+# JMeter Result Files
+*.jtl
+*.log
+jmeter.log
+
+# Generated Reports
+results/reports/
+results/**/
+!results/README.md
+
+# JMeter Backup Files
+*.jmx~
+*.jmx.backup
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.tmp
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Java Files (if any custom plugins)
+*.class
+*.jar
+target/
+build/
+
+# Temporary Files
+temp/
+tmp/
+*.cache
+
+# System Files
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage Reports
+coverage/
+*.lcov
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Documentation Build
+docs/_build/
+site/
+
+# Sensitive Data (even though this is test data)
+**/production-*
+**/prod-*
+**/*-secret*
+**/*-private*
+
+# Large Files
+*.zip
+*.tar.gz
+*.rar
+
+# Performance Test Artifacts
+heap-dumps/
+gc-logs/
+thread-dumps/
+
+# Custom Exclusions
+custom-data/
+local-config/

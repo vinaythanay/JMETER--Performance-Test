@@ -1,0 +1,16 @@
+scenario,endpoint,method,expected_response_time,priority
+user_registration,/users,POST,500,high
+user_login,/auth/login,POST,300,high
+get_user_profile,/users/${userId},GET,200,high
+update_user_profile,/users/${userId},PUT,400,medium
+get_all_posts,/posts,GET,800,high
+get_single_post,/posts/${postId},GET,150,high
+create_post,/posts,POST,600,medium
+update_post,/posts/${postId},PUT,500,medium
+delete_post,/posts/${postId},DELETE,200,low
+search_posts,/posts/search?q=${query},GET,1000,medium
+get_comments,/posts/${postId}/comments,GET,300,medium
+create_comment,/posts/${postId}/comments,POST,400,medium
+get_user_posts,/users/${userId}/posts,GET,600,low
+get_categories,/categories,GET,200,low
+upload_file,/files/upload,POST,2000,low
